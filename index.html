@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Informations légales et assistance pour le service Érica.">
+
+    <title>Érica — Informations légales</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js?64"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/app.css">
+
+    <style>
+        :root {
+            --page-bg: var(--tg-theme-bg-color, var(--tg-fallback-bg-color, #ffffff));
+            --page-secondary: var(--tg-theme-secondary-bg-color, var(--tg-fallback-secondary-bg-color, #f4f4f5));
+            --page-text: var(--tg-theme-text-color, var(--tg-fallback-text-color, #111827));
+            --page-hint: var(--tg-theme-hint-color, var(--tg-fallback-hint-color, #707579));
+            --page-accent: var(--tg-theme-accent-text-color, var(--tg-fallback-accent-text-color, #3390ec));
+            --page-separator: var(--tg-theme-section-separator-color, var(--tg-fallback-section-separator-color, #e5e7eb));
+            --brand-accent: var(--page-accent);
+            --brand-text: var(--page-text);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Poppins", Helvetica, sans-serif;
+            color: var(--page-text);
+            background:
+                radial-gradient(circle at 88% 8%, rgba(51, 144, 236, 0.10), transparent 22rem),
+                var(--page-bg);
+        }
+
+        a { color: inherit; text-decoration: none; }
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid color-mix(in srgb, var(--page-separator) 75%, transparent);
+            background: color-mix(in srgb, var(--page-bg) 92%, transparent);
+            backdrop-filter: blur(16px);
+        }
+
+        .header-inner,
+        .container,
+        .footer-inner {
+            width: min(1250px, calc(100% - 40px));
+            margin-inline: auto;
+        }
+
+        .header-inner {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
+
+        .brand-mark {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 14px;
+            color: #fff;
+            background: linear-gradient(135deg, #6821fd 0%, #3390ec 55%, #03d2ff 100%);
+            box-shadow: 0 10px 24px rgba(51, 144, 236, 0.22);
+        }
+
+        .theme-toggle {
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--page-separator);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: var(--page-hint);
+            background: transparent;
+            cursor: pointer;
+            transition: 180ms ease;
+        }
+
+        .theme-toggle:hover {
+            color: var(--brand-accent);
+            border-color: var(--brand-accent);
+            transform: translateY(-1px);
+        }
+
+        main { padding: 48px 0 64px; }
+
+        .hero {
+            overflow: hidden;
+            position: relative;
+            border: 1px solid var(--page-separator);
+            border-radius: 28px;
+            background: var(--page-secondary);
+            padding: 44px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            right: -90px;
+            bottom: -150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(104, 33, 253, 0.16), rgba(3, 210, 255, 0.14));
+        }
+
+        .eyebrow {
+            margin: 0 0 10px;
+            color: var(--brand-accent);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        h1 { margin: 0; max-width: 760px; font-size: clamp(2.25rem, 5vw, 4.25rem); line-height: 1.05; letter-spacing: -0.04em; }
+        .hero-description { max-width: 680px; margin: 18px 0 0; color: var(--page-hint); font-size: 1.08rem; line-height: 1.75; }
+        .updated { margin: 22px 0 0; color: var(--page-hint); font-size: 0.85rem; }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 28px;
+        }
+
+        .card {
+            min-height: 290px;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid var(--page-separator);
+            border-radius: 24px;
+            background: var(--page-secondary);
+            padding: 32px;
+            transition: 180ms ease;
+        }
+
+        .card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--brand-accent) 55%, var(--page-separator)); }
+
+        .card-icon {
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            color: var(--brand-accent);
+            background: color-mix(in srgb, var(--brand-accent) 12%, var(--page-bg));
+            font-size: 1.25rem;
+        }
+
+        .card h2 { margin: 22px 0 10px; font-size: 1.35rem; }
+        .card p { margin: 0; color: var(--page-hint); line-height: 1.75; }
+
+        .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            align-self: flex-start;
+            margin-top: auto;
+            padding-top: 24px;
+            color: var(--brand-accent);
+            font-weight: 700;
+        }
+
+        .card-link i { font-size: 0.75rem; transition: 180ms ease; }
+        .card-link:hover i { transform: translateX(3px); }
+
+        .support {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            margin-top: 28px;
+            border: 1px dashed var(--page-separator);
+            border-radius: 24px;
+            padding: 28px 32px;
+        }
+
+        .support h2 { margin: 0 0 6px; font-size: 1.15rem; }
+        .support p { margin: 0; color: var(--page-hint); }
+
+        .support-link {
+            flex: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 12px;
+            background: var(--brand-accent);
+            color: #fff;
+            padding: 13px 18px;
+            font-weight: 700;
+        }
+
+        footer { border-top: 1px solid var(--page-separator); background: var(--page-secondary); }
+        .footer-inner { padding: 36px 0 28px; }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 32px;
+        }
+
+        .footer-grid h2 { margin: 0 0 12px; color: var(--brand-accent); font-size: 0.9rem; }
+        .footer-brand p { max-width: 380px; margin: 10px 0 0; color: var(--page-hint); font-size: 0.88rem; line-height: 1.7; }
+        .footer-links { display: flex; flex-direction: column; gap: 8px; color: var(--page-hint); font-size: 0.88rem; }
+        .footer-links a:hover { color: var(--brand-accent); }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid var(--page-separator);
+            color: var(--page-hint);
+            font-size: 0.76rem;
+        }
+
+        @media (max-width: 760px) {
+            .header-inner, .container, .footer-inner { width: min(100% - 32px, 1250px); }
+            .header-inner { height: 68px; }
+            main { padding: 32px 0 48px; }
+            .hero { border-radius: 22px; padding: 28px 24px; }
+            .cards { grid-template-columns: 1fr; }
+            .card { min-height: 260px; padding: 24px; }
+            .support { align-items: flex-start; flex-direction: column; padding: 24px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { scroll-behavior: auto !important; transition: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a class="brand" href="./" aria-label="Érica — accueil">
+                <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+                <span>Érica</span>
+            </a>
+
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer le thème">
+                <i id="theme-icon" class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="hero" aria-labelledby="page-title">
+                <p class="eyebrow">Informations légales</p>
+                <h1 id="page-title">Des informations claires sur Érica.</h1>
+                <p class="hero-description">
+                    Consultez nos engagements concernant vos données personnelles ou découvrez comment demander la suppression de votre compte et des informations qui lui sont associées.
+                </p>
+                <p class="updated">Dernière mise à jour : 2 décembre 2026</p>
+            </section>
+
+            <section class="cards" aria-label="Documents disponibles">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h2>Politique de confidentialité</h2>
+                    <p>Découvrez les données collectées par Érica, leurs utilisations, les services tiers concernés et vos droits.</p>
+                    <a class="card-link" href="privacy-policy.html">
+                        Consulter la politique
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-user-shield"></i></div>
+                    <h2>Suppression des données</h2>
+                    <p>Comprenez quelles informations peuvent être supprimées et découvrez les étapes pour effectuer une demande.</p>
+                    <a class="card-link" href="data-deletion.html">
+                        Voir la procédure
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+            </section>
+
+            <section class="support">
+                <div>
+                    <h2>Besoin d’assistance ?</h2>
+                    <p>Notre équipe peut vous accompagner pour toute question concernant vos données.</p>
+                </div>
+                <a class="support-link" href="http://t.me/profile_ai" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-telegram"></i>
+                    Contacter Érica
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="./">
+                        <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+                        <span>Érica</span>
+                    </a>
+                    <p>Transforme ta carrière avec l’intelligence artificielle.</p>
+                </div>
+
+                <div>
+                    <h2>Informations légales</h2>
+                    <nav class="footer-links" aria-label="Informations légales">
+                        <a href="privacy-policy.html">Politique de confidentialité</a>
+                        <a href="data-deletion.html">Suppression des données</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <h2>Support</h2>
+                    <nav class="footer-links" aria-label="Support">
+                        <a href="http://t.me/profile_ai" target="_blank" rel="noopener noreferrer">Contacter Érica</a>
+                        <a href="mailto:gyslain.company@gmail.com">Nous écrire</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Érica. Tous droits réservés.</p>
+                <p>Dernière mise à jour : 2 décembre 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (() => {
+            const root = document.documentElement;
+            const toggle = document.getElementById('theme-toggle');
+            const icon = document.getElementById('theme-icon');
+            const tg = window.Telegram?.WebApp;
+
+            const applyTheme = (dark) => {
+                root.classList.toggle('dark', dark);
+                root.classList.toggle('light', !dark);
+                icon?.classList.toggle('fa-moon', !dark);
+                icon?.classList.toggle('fa-sun', dark);
+                document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#212121' : '#ffffff');
+
+                root.style.setProperty('--page-bg', dark ? '#212121' : '#ffffff');
+                root.style.setProperty('--page-secondary', dark ? '#0f0f0f' : '#f4f4f5');
+                root.style.setProperty('--page-text', dark ? '#ffffff' : '#111827');
+                root.style.setProperty('--page-hint', dark ? '#aaaaaa' : '#707579');
+                root.style.setProperty('--page-separator', dark ? '#3b3b3d' : '#e5e7eb');
+            };
+
+            const saved = localStorage.getItem('color-scheme');
+            let dark = saved ? saved === 'dark' : (tg ? tg.colorScheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
+            applyTheme(dark);
+
+            tg?.ready();
+            tg?.expand();
+
+            if (tg?.themeParams) {
+                const mapping = {
+                    bg_color: 'bg', secondary_bg_color: 'secondary-bg', text_color: 'text', hint_color: 'hint',
+                    link_color: 'link', button_color: 'button', button_text_color: 'button-text',
+                    accent_text_color: 'accent-text', section_separator_color: 'section-separator'
+                };
+                for (const [telegramName, cssName] of Object.entries(mapping)) {
+                    if (tg.themeParams[telegramName]) {
+                        root.style.setProperty(`--tg-theme-${cssName}-color`, tg.themeParams[telegramName]);
+                    }
+                }
+            }
+
+            toggle?.addEventListener('click', () => {
+                dark = !dark;
+                localStorage.setItem('color-scheme', dark ? 'dark' : 'light');
+                applyTheme(dark);
+            });
+
+            tg?.onEvent('themeChanged', () => {
+                if (!localStorage.getItem('color-scheme')) applyTheme(tg.colorScheme === 'dark');
+            });
+        })();
+    </script>
+</body>
+</html>

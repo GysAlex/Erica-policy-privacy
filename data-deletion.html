@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Procédure de demande de suppression des données personnelles associées à Érica.">
+
+    <title>Suppression des données — Érica</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js?64"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/app.css">
+    <style>
+        :root {
+            --page-bg: var(--tg-theme-bg-color, var(--tg-fallback-bg-color, #ffffff));
+            --page-secondary: var(--tg-theme-secondary-bg-color, var(--tg-fallback-secondary-bg-color, #f4f4f5));
+            --page-text: var(--tg-theme-text-color, var(--tg-fallback-text-color, #000000));
+            --page-hint: var(--tg-theme-hint-color, var(--tg-fallback-hint-color, #707579));
+            --page-accent: var(--tg-theme-accent-text-color, var(--tg-fallback-accent-text-color, #3390ec));
+            --page-separator: var(--tg-theme-section-separator-color, var(--tg-fallback-section-separator-color, #c8c6cc));
+            --brand-text: var(--page-text);
+            --brand-accent: var(--page-accent);
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Poppins', Helvetica, sans-serif;
+            background-image: radial-gradient(circle at 88% 5%, rgba(51, 144, 236, 0.06), transparent 18rem);
+        }
+        .legal-content section { scroll-margin-top: 6rem; }
+        .legal-content p, .legal-content li { line-height: 1.75; }
+
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+</head>
+<body class="min-h-screen bg-(--page-bg) text-(--page-text)">
+    <header
+    class="sticky top-0 z-50 border-b border-(--tg-theme-section-separator-color)/70 bg-(--tg-theme-bg-color)/92 backdrop-blur-xl">
+    <div class="mx-auto flex h-20 max-w-312.5 items-center justify-between px-5 md:px-8">
+        <a href="index.html" class="flex items-center" aria-label="Érica — accueil">
+            <div class="relative">
+                <svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+                    <defs>
+                        <style>
+                            .cls-1 {
+                                fill: url(#Dégradé_sans_nom_100);
+                            }
+
+                            .cls-2 {
+                                fill: url(#Dégradé_sans_nom_120);
+                            }
+
+                            .cls-3 {
+                                fill: url(#Dégradé_sans_nom_104);
+                            }
+
+                            .cls-4 {
+                                fill: url(#Dégradé_sans_nom_107);
+                            }
+
+                            .cls-5 {
+                                fill: url(#Dégradé_sans_nom_115);
+                            }
+
+                            .cls-6 {
+                                fill: #c757fa;
+                            }
+
+                            .cls-7 {
+                                fill: url(#Dégradé_sans_nom_37);
+                            }
+
+                            .cls-8 {
+                                fill: url(#Dégradé_sans_nom_98);
+                            }
+
+                            .cls-9 {
+                                fill: #fff;
+                            }
+                        </style>
+                        <linearGradient id="Dégradé_sans_nom_100" x1="6.17" y1="1090.69" x2="1913.83" y2="-10.69"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#000018" />
+                            <stop offset="1" stop-color="#030f61" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_120" x1="652.34" y1="417.32" x2="817.27" y2="417.32"
+                            gradientTransform="matrix(0.92, 0.09, -0.1, 1.06, 99.58, -79.25)"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.18" stop-color="#02015d" />
+                            <stop offset="0.31" stop-color="#0e0a89" />
+                            <stop offset="0.45" stop-color="#1a13b3" />
+                            <stop offset="0.58" stop-color="#2319d2" />
+                            <stop offset="0.69" stop-color="#281de4" />
+                            <stop offset="0.77" stop-color="#2a1eeb" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_104" x1="632.97" y1="340.18" x2="1171.95" y2="340.18"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.4" stop-color="#6821fd" />
+                            <stop offset="0.46" stop-color="#5b40fd" />
+                            <stop offset="0.59" stop-color="#4576fd" />
+                            <stop offset="0.71" stop-color="#33a1fe" />
+                            <stop offset="0.81" stop-color="#26c0fe" />
+                            <stop offset="0.9" stop-color="#1fd2fe" />
+                            <stop offset="0.96" stop-color="#1cd9fe" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_107" x1="683.24" y1="441.57" x2="1192.84" y2="441.57"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.29" stop-color="#411ffd" />
+                            <stop offset="0.34" stop-color="#3839fd" />
+                            <stop offset="0.45" stop-color="#256ffe" />
+                            <stop offset="0.56" stop-color="#169afe" />
+                            <stop offset="0.65" stop-color="#0cb9ff" />
+                            <stop offset="0.73" stop-color="#05cbff" />
+                            <stop offset="0.79" stop-color="#03d2ff" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_115" x1="746.44" y1="597.3" x2="1194.69" y2="597.3"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.13" stop-color="#02007e" />
+                            <stop offset="0.23" stop-color="#0b149c" />
+                            <stop offset="0.47" stop-color="#1e41e2" />
+                            <stop offset="0.58" stop-color="#2653fd" />
+                            <stop offset="0.87" stop-color="#98fcff" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_37" x1="641.91" y1="572.38" x2="746.44" y2="572.38"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.27" stop-color="#e784fe" />
+                            <stop offset="0.43" stop-color="#cc6ffc" />
+                            <stop offset="0.58" stop-color="#ba61fb" />
+                            <stop offset="0.69" stop-color="#b35cfb" />
+                        </linearGradient>
+                        <linearGradient id="Dégradé_sans_nom_98" x1="1140.58" y1="279.43" x2="1245.1" y2="279.43"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0.28" stop-color="#00f1fc" />
+                            <stop offset="0.67" stop-color="#00acff" />
+                        </linearGradient>
+                    </defs>
+                    <rect class="cls-1" width="1920" height="1080" />
+                    <path class="cls-2"
+                        d="M822.17,330.48s-149,57.59-171.31,193.46c-.07.73,10.26-8.9,40.11-18.92,0,0,16.5-5.59,75.45-60.36C766.42,444.66,764.51,387.74,822.17,330.48Z" />
+                    <path class="cls-3"
+                        d="M1171.93,214.89s3.86-40.53-110-68.83c0-.64-142.8-23.15-242.5,39.24,0,.64-99.05,52.74-146.65,138.29,0,1.29-55.64,84.27-35.38,174-1,1,3.54,26.37,10,41.16.32.65,6.75-16.08,10.61-18 .33.32-7.55-58.85,70.6-131.22.48-.48,57.08-46.31,91.82-56.92-.32.32,118-127.36,263.4-31.52,0,0,26.37-11.9,51.46-48.89C1135.91,252.19,1143,231.61,1171.93,214.89Z" />
+                    <path class="cls-4"
+                        d="M683.24,518.52l96-81.72,69.23-60.06s32.08-25.81,70-26.45c.32-.32,99.06-3.22,99.06-3.22s44.86,6.27,116.26-70.92c.49,0,10.13-14.31,17.85-24.6,0,.32-23.15,62.39,41.17,77.19,0,.64-109,96.48-109,96.48s-48.4,45.35-84.58,46.8c0,.48-96.77,1.77-96.77,1.77s-42.17-1.93-102.63,63.68c.32.32-32.81,27.33-43.42,59.5,1,.32-8.69,24.12-33.13,34.41.32.64-4.5.32-11.26-10,0,0,29.11-4.18,35.38-47.12,1,.48.4-32.42-27-48.24C720.87,526.05,718.94,519.68,683.24,518.52Z" />
+                    <path class="cls-5"
+                        d="M813.33,526.53s62.72,73,179.14,26.05c.65,1.93,84.91-10.29,168.53-49.53-.64,0,43.1-11.26,31.84,32.64-.16,1-45,112.41-203.26,150,1.93,1-129.29,38.6-243.14-69.47,1,1,3.54-2.87,11.58-19,.32.31-3.54-8.7,32.48-50.51C791.14,547.44,803,533,813.33,526.53Z" />
+                    <path class="cls-6"
+                        d="M723.92,631.58s65,67.41,196.19,61.26c1.93-.35-109-3.25-173.67-77.54C746.44,616.26,723.92,631.58,723.92,631.58Z" />
+                    <ellipse class="cls-7" cx="694.18" cy="572.38" rx="52.26" ry="53.85" />
+                    <ellipse class="cls-8" cx="1192.84" cy="279.43" rx="52.26" ry="53.85" />
+                    <path class="cls-9"
+                        d="M721,940.25q-18.1,0-32.16-7.74a56.63,56.63,0,0,1-22-21.37q-8-13.62-8-31.28,0-17.88,7.52-31.5A55,55,0,0,1,687.24,827q13.29-7.72,30.52-7.74,17,0,29.21,7.53a49,49,0,0,1,18.64,20.71Q772,860.68,772,877.9a9.1,9.1,0,0,1-2.84,6.86,9.93,9.93,0,0,1-7.19,2.73H674.16V870.05h87.2l-8.94,6.1a46.76,46.76,0,0,0-4.36-19.51A33.18,33.18,0,0,0,736.29,843q-7.63-5-18.53-5-12.43,0-21.26,5.45a35.15,35.15,0,0,0-13.41,14.94,48.79,48.79,0,0,0-4.57,21.47A41.62,41.62,0,0,0,684,901.22a39.74,39.74,0,0,0,15,14.83,43.8,43.8,0,0,0,22,5.45A41.43,41.43,0,0,0,734.87,919a43,43,0,0,0,11.44-5.78,12.39,12.39,0,0,1,7.09-2.5,9.5,9.5,0,0,1,6.65,2.29,10.31,10.31,0,0,1,3.92,7.19c.14,2.61-1,4.87-3.49,6.76a60.32,60.32,0,0,1-18.42,9.59A65.93,65.93,0,0,1,721,940.25Z" />
+                    <path class="cls-9"
+                        d="M811.27,939.37c-3.48,0-6.17-.9-8.06-2.72s-2.84-4.54-2.84-8.18V831q0-5.24,2.84-8.07t8.06-2.83c3.64,0,6.36.91,8.18,2.72s2.72,4.55,2.72,8.18v97.44q0,5.24-2.72,8.07C817.63,938.43,814.91,939.37,811.27,939.37Zm-.21-74.55a43.51,43.51,0,0,1,6.43-23.44,47.09,47.09,0,0,1,17.33-16.46,48.32,48.32,0,0,1,24-6.1q13.08,0,19.51,4.25t4.9,10.14a8.35,8.35,0,0,1-2.5,4.68,8.62,8.62,0,0,1-4.25,2.07,12.87,12.87,0,0,1-5.24-.21q-14-2.84-25.06-.44t-17.56,8.94q-6.42,6.54-6.43,16.57Z" />
+                    <path class="cls-9"
+                        d="M919.62,800.73a14.53,14.53,0,1,1,10.14-4.26A13.85,13.85,0,0,1,919.62,800.73Zm0,138.64a10.81,10.81,0,0,1-11.12-11.12v-97a10.69,10.69,0,0,1,3.16-8.07,11.07,11.07,0,0,1,19.08,8.07v97a11,11,0,0,1-3,8A10.71,10.71,0,0,1,919.62,939.37Z" />
+                    <path class="cls-9"
+                        d="M1026.22,940.25q-17.44,0-31.07-8a57.53,57.53,0,0,1-21.36-21.58,61.37,61.37,0,0,1-7.74-30.85q0-17.65,7.63-31.39A55.55,55.55,0,0,1,994.61,827q13.29-7.72,30.52-7.74a55.74,55.74,0,0,1,23.54,4.91,56.56,56.56,0,0,1,19.19,14.72q3,3.48,2.18,7.19a11.4,11.4,0,0,1-4.8,6.54,8.3,8.3,0,0,1-6.76,1.42,13.29,13.29,0,0,1-6.76-3.82,35.05,35.05,0,0,0-26.59-11.33,37.23,37.23,0,0,0-19.62,5.12,35.48,35.48,0,0,0-13.3,14.28q-4.8,9.15-4.8,21.58a43.65,43.65,0,0,0,4.91,20.93,37.39,37.39,0,0,0,13.62,14.49,37.94,37.94,0,0,0,20.28,5.34,43.79,43.79,0,0,0,13.4-1.85A32.08,32.08,0,0,0,1050.2,913a13.22,13.22,0,0,1,7.19-3.17,8.62,8.62,0,0,1,6.54,2.08,10.41,10.41,0,0,1,4.14,6.86,8.08,8.08,0,0,1-2.61,6.87Q1049.76,940.25,1026.22,940.25Z" />
+                    <path class="cls-9"
+                        d="M1152.88,940.25a52.54,52.54,0,0,1-28.56-8,56.62,56.62,0,0,1-20-21.58q-7.3-13.63-7.3-30.85a60.68,60.68,0,0,1,8-31,59,59,0,0,1,21.59-21.69,60.1,60.1,0,0,1,82.62,21.69,60.69,60.69,0,0,1,8,31h-8.51q0,17.22-7.3,30.85a56.62,56.62,0,0,1-20,21.58A52.53,52.53,0,0,1,1152.88,940.25Zm4.36-19.63a37.1,37.1,0,0,0,19.83-5.34,38,38,0,0,0,13.74-14.6,43.08,43.08,0,0,0,5-20.82,43.53,43.53,0,0,0-5-21,38.09,38.09,0,0,0-13.74-14.6,39.3,39.3,0,0,0-39.56,0,38.57,38.57,0,0,0-14,14.6,42.81,42.81,0,0,0-5.12,21,42.37,42.37,0,0,0,5.12,20.82,38.5,38.5,0,0,0,14,14.6A37.27,37.27,0,0,0,1157.24,920.62Zm48.83,19A10.81,10.81,0,0,1,1195,928.47V895.12l4.14-23.11,18.1,7.85v48.61a10.82,10.82,0,0,1-11.12,11.12Z" />
+                </svg>
+            </div>
+        </a>
+
+        <div class="flex items-center gap-3">
+            <button id="theme-toggle" type="button"
+                class="grid size-10 place-items-center rounded-full border border-(--tg-theme-section-separator-color) text-(--tg-theme-hint-color) transition hover:border-(--brand-accent) hover:text-(--brand-accent)"
+                aria-label="Changer le thème">
+                <i id="theme-icon" class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </div>
+</header>
+    <main class="mx-auto max-w-312.5 px-5 py-8 sm:px-8 sm:py-12">
+            <div
+        class="mb-8 rounded-[28px] border border-(--tg-theme-section-separator-color) bg-(--tg-theme-secondary-bg-color) px-6 py-8 sm:px-10 sm:py-10">
+        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-(--brand-accent)">Informations légales</p>
+        <h1 class="text-3xl font-bold tracking-tight text-(--brand-text) sm:text-5xl">Politique de suppression des données
+        </h1>
+        <p class="mt-4 max-w-2xl text-base text-(--tg-theme-hint-color) sm:text-lg">
+            Découvrez comment demander la suppression de votre compte Érica et des données personnelles associées.
+        </p>
+        <p class="mt-5 text-sm text-(--tg-theme-hint-color)">Dernière mise à jour : 2 décembre 2026</p>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-[220px_minmax(0,1fr)]">
+        <aside class="hidden lg:block">
+            <nav class="sticky top-24 rounded-2xl border border-(--tg-theme-section-separator-color) bg-(--tg-theme-secondary-bg-color) p-4"
+                aria-label="Sommaire">
+                <p class="mb-3 px-2 text-xs font-bold uppercase tracking-wider text-(--tg-theme-hint-color)">Sommaire</p>
+                <div class="space-y-1 text-sm text-(--tg-theme-text-color)">
+                    <a class="block rounded-lg px-2 py-2 hover:bg-(--brand-accent)/10 hover:text-(--brand-accent)"
+                        href="#donnees">Données concernées</a>
+                    <a class="block rounded-lg px-2 py-2 hover:bg-(--brand-accent)/10 hover:text-(--brand-accent)"
+                        href="#demande">Comment demander</a>
+                    <a class="block rounded-lg px-2 py-2 hover:bg-(--brand-accent)/10 hover:text-(--brand-accent)"
+                        href="#confirmation">Confirmation</a>
+                    <a class="block rounded-lg px-2 py-2 hover:bg-(--brand-accent)/10 hover:text-(--brand-accent)"
+                        href="#delai">Délais et exceptions</a>
+                    <a class="block rounded-lg px-2 py-2 hover:bg-(--brand-accent)/10 hover:text-(--brand-accent)"
+                        href="#contact">Assistance</a>
+                </div>
+            </nav>
+        </aside>
+
+
+        <article class="legal-content space-y-5">
+
+            
+            <section id="donnees"
+                class="rounded-2xl border border-[var(--page-separator)] bg-[var(--page-secondary)] p-6 sm:p-8">
+
+                <h2 class="mb-4 flex items-center gap-3 text-xl font-bold">
+                    <span class="text-[var(--page-accent)]">01</span>
+                    Données concernées
+                </h2>
+
+                <p class="text-[var(--page-hint)]">
+                    Vous pouvez demander la suppression de votre compte Érica et des données personnelles
+                    qui lui sont associées. Cette demande peut notamment concerner :
+                </p>
+
+                <ul class="mt-4 list-disc space-y-2 pl-5 text-[var(--page-hint)] marker:text-[var(--page-accent)]">
+                    <li>vos informations personnelles et coordonnées ;</li>
+                    <li>votre profil professionnel, vos compétences et vos expériences ;</li>
+                    <li>vos CV, lettres de motivation et autres documents transmis ou générés ;</li>
+                    <li>vos conversations et pièces jointes échangées avec Érica ;</li>
+                    <li>vos préférences et historiques de recherche d'emploi ;</li>
+                    <li>les autres données d'utilisation associées à votre compte.</li>
+                </ul>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Certaines informations peuvent toutefois être conservées temporairement lorsqu'elles
+                    sont nécessaires au respect d'une obligation légale, à la gestion d'un litige,
+                    à la prévention de la fraude ou à la sécurité du service.
+                </p>
+            </section>
+
+
+            
+            <section id="demande"
+                class="rounded-2xl border border-[var(--page-separator)] bg-[var(--page-secondary)] p-6 sm:p-8">
+
+                <h2 class="mb-4 flex items-center gap-3 text-xl font-bold">
+                    <span class="text-[var(--page-accent)]">02</span>
+                    Comment demander la suppression
+                </h2>
+
+                <p class="mb-4 text-[var(--page-hint)]">
+                    Nous souhaitons rendre cette démarche aussi simple que possible.
+                    Vous n'avez pas besoin de rédiger une demande complexe : il suffit de nous
+                    indiquer que vous souhaitez supprimer votre compte ou vos données.
+                </p>
+
+                <ol class="space-y-4 text-[var(--page-hint)]">
+
+                    <li>
+                        <strong class="text-[var(--page-text)]">
+                            Depuis WhatsApp ou Telegram :
+                        </strong>
+                        vous pouvez contacter Érica ou l'assistance en indiquant simplement
+                        « Je souhaite supprimer mon compte » ou « Je souhaite supprimer mes données ».
+                        Veillez à utiliser le numéro ou le compte associé aux données concernées.
+                    </li>
+
+                    <li>
+                        <strong class="text-[var(--page-text)]">
+                            Depuis la webapp :
+                        </strong>
+                        vous pouvez utiliser la fonctionnalité de suppression disponible dans
+                        les paramètres de votre compte, lorsque celle-ci est accessible.
+                    </li>
+
+                    <li>
+                        <strong class="text-[var(--page-text)]">
+                            Par demande directe :
+                        </strong>
+                        vous pouvez également contacter notre assistance par Telegram ou par
+                        courrier électronique. Précisez le canal utilisé et l'identifiant
+                        associé à votre compte afin de faciliter son identification.
+                    </li>
+
+                </ol>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Si vous ne savez pas comment effectuer la démarche depuis votre application
+                    de messagerie, notre assistance peut vous accompagner.
+                </p>
+            </section>
+
+
+            
+            <section id="confirmation"
+                class="rounded-2xl border border-[var(--page-separator)] bg-[var(--page-secondary)] p-6 sm:p-8">
+
+                <h2 class="mb-4 flex items-center gap-3 text-xl font-bold">
+                    <span class="text-[var(--page-accent)]">03</span>
+                    Vérification et confirmation
+                </h2>
+
+                <p class="text-[var(--page-hint)]">
+                    Afin de protéger vos informations et d'éviter les suppressions accidentelles
+                    ou effectuées par une personne non autorisée, nous pouvons vérifier votre
+                    identité ou vous demander de confirmer votre demande depuis le canal associé
+                    à votre compte.
+                </p>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Une fois la demande vérifiée, nous procédons à son traitement et vous
+                    informons de son avancement. Une confirmation de suppression vous sera
+                    communiquée lorsque le processus sera terminé et que cette confirmation
+                    sera techniquement possible.
+                </p>
+            </section>
+
+
+            
+            <section id="delai"
+                class="rounded-2xl border border-[var(--page-separator)] bg-[var(--page-secondary)] p-6 sm:p-8">
+
+                <h2 class="mb-4 flex items-center gap-3 text-xl font-bold">
+                    <span class="text-[var(--page-accent)]">04</span>
+                    Délais et exceptions
+                </h2>
+
+                <p class="text-[var(--page-hint)]">
+                    Après validation de votre demande, la suppression des données actives
+                    est généralement effectuée dans un délai de 30 jours.
+                </p>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Certaines données peuvent nécessiter un délai supplémentaire avant leur
+                    suppression définitive, notamment lorsqu'elles figurent dans des sauvegardes
+                    techniques ou chez des prestataires intervenant dans le fonctionnement du service.
+                </p>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Nous pouvons également conserver certaines informations lorsque cela est
+                    nécessaire pour respecter une obligation légale, notamment comptable,
+                    fiscale ou administrative, gérer une réclamation, prévenir une fraude
+                    ou établir et défendre des droits.
+                </p>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Les données conservées pour ces motifs ne sont maintenues que pour les
+                    finalités qui justifient leur conservation et pendant la durée nécessaire.
+                </p>
+            </section>
+
+
+            
+            <section id="contact"
+                class="rounded-2xl border border-[var(--page-separator)] bg-[var(--page-secondary)] p-6 sm:p-8">
+
+                <h2 class="mb-4 flex items-center gap-3 text-xl font-bold">
+                    <span class="text-[var(--page-accent)]">05</span>
+                    Besoin d'assistance ?
+                </h2>
+
+                <p class="text-[var(--page-hint)]">
+                    Vous avez des difficultés à effectuer votre demande, souhaitez obtenir
+                    des précisions sur les données concernées ou voulez connaître l'état
+                    d'avancement de votre demande ?
+                </p>
+
+                <p class="mt-4 text-[var(--page-hint)]">
+                    Notre équipe est disponible pour vous accompagner dans cette démarche.
+                    Vous pouvez nous contacter directement depuis Telegram.
+                </p>
+
+                <a href="http://t.me/profile_ai" target="_blank" rel="noopener noreferrer"
+                    class="mt-5 inline-flex items-center gap-2 rounded-xl bg-(--brand-accent) px-5 py-3 font-semibold text-white transition hover:-translate-y-0.5 hover:brightness-95">
+
+                    <i class="fa-brands fa-telegram"></i>
+                    Contacter l'assistance
+
+                </a>
+            </section>
+
+        </article>
+
+    </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+                        <span>Érica</span>
+                    </a>
+                    <p>Transforme ta carrière avec l’intelligence artificielle.</p>
+                </div>
+
+                <div>
+                    <h2>Informations légales</h2>
+                    <nav class="footer-links" aria-label="Informations légales">
+                        <a href="privacy-policy.html">Politique de confidentialité</a>
+                        <a href="data-deletion.html">Suppression des données</a>
+                    </nav>
+                </div>
+
+                <div>
+                    <h2>Support</h2>
+                    <nav class="footer-links" aria-label="Support">
+                        <a href="http://t.me/profile_ai" target="_blank" rel="noopener noreferrer">Contacter Érica</a>
+                        <a href="mailto:gyslain.company@gmail.com">Nous écrire</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Érica. Tous droits réservés.</p>
+                <p>Dernière mise à jour : 2 décembre 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (() => {
+            const root = document.documentElement;
+            const toggle = document.getElementById('theme-toggle');
+            const icon = document.getElementById('theme-icon');
+            const tg = window.Telegram?.WebApp;
+
+            const applyTheme = (dark) => {
+                root.classList.toggle('dark', dark);
+                root.classList.toggle('light', !dark);
+                icon?.classList.toggle('fa-moon', !dark);
+                icon?.classList.toggle('fa-sun', dark);
+                document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#212121' : '#ffffff');
+
+                root.style.setProperty('--page-bg', dark ? '#212121' : '#ffffff');
+                root.style.setProperty('--page-secondary', dark ? '#0f0f0f' : '#f4f4f5');
+                root.style.setProperty('--page-text', dark ? '#ffffff' : '#000000');
+                root.style.setProperty('--page-hint', dark ? '#aaaaaa' : '#707579');
+                root.style.setProperty('--page-separator', dark ? '#3b3b3d' : '#c8c6cc');
+            };
+
+            const saved = localStorage.getItem('color-scheme');
+            let dark = saved ? saved === 'dark' : (tg ? tg.colorScheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
+            applyTheme(dark);
+
+            tg?.ready();
+            tg?.expand();
+
+            if (tg?.themeParams) {
+                const mapping = {
+                    bg_color: 'bg', secondary_bg_color: 'secondary-bg', text_color: 'text', hint_color: 'hint',
+                    link_color: 'link', button_color: 'button', button_text_color: 'button-text',
+                    accent_text_color: 'accent-text', section_separator_color: 'section-separator'
+                };
+                for (const [telegramName, cssName] of Object.entries(mapping)) {
+                    if (tg.themeParams[telegramName]) {
+                        root.style.setProperty(`--tg-theme-${cssName}-color`, tg.themeParams[telegramName]);
+                    }
+                }
+            }
+
+            toggle?.addEventListener('click', () => {
+                dark = !dark;
+                localStorage.setItem('color-scheme', dark ? 'dark' : 'light');
+                applyTheme(dark);
+            });
+
+            tg?.onEvent('themeChanged', () => {
+                if (!localStorage.getItem('color-scheme')) applyTheme(tg.colorScheme === 'dark');
+            });
+        })();
+    </script>
+</body>
+</html>
